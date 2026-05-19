@@ -170,7 +170,7 @@ Capital loss appearing in the top 5 was a notable finding -- individuals who exp
 **Requirements:** Python 3.8 or higher
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/finding-donors-charityml.git
+git clone https://github.com/mukhtardualeh/finding-donors-charityml.git
 cd finding-donors-charityml
 pip install -r requirements.txt
 ```
